@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="layout.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>The code magazine</title>
+</head>
+
+<body>
+
+    <!-- SITE HEADER -->
+    <header class="main-header">
+
+        <h1>📰The code magazine</h1>
+        <nav>
+            <a href="#">Blog</a>
+            <a href="#">Challenge</a>
+            <a href="#">Flexbox</a>
+            <a href="#">CSS Grid</a>
+        </nav>
+    </header>
+    <!-- MAIN CONTENT -->
+    <main>
+        <article>
+
+            <h2>The Basic Language of the Web: HTML</h2>
+            <img src="image/laura-jones.jpg" width="60" height="60" alt="Laura Jones" class="bw-image">
+            <p>Posted by <strong>Laura Jones</strong> on Monday, June 21st 2027</p>
+
+            <img src="image/post-img.jpg" width="800" height="300" alt="post-img, HTML code" class="bw-image">
+            <p>
+                All modern websites and web applications are built using three <i>fundamental</i>
+                technologies: HTML, CSS and JavaScript. These are the languages of the web.
+            </p>
+
+            <h3>What is HTML?</h3>
+            <p>
+                HTML stands for <b>H</b>yper<b>T</b>ext <b>M</b>arkup <b>L</b>anguage. It's a markup language that web
+                developers use to structure and describe the content of a webpage.
+            </p>
+
+            <p>HTML consists of elements that describe different types of content: paragraphs, links,
+                headings, images, video, etc. Web browsers understand HTML and render HTML code as websites.
+            </p>
+            <p>In HTML, each element is made up of 3 parts:</p>
+            <ol>
+                <li>The Opening tag</li>
+                <li>The Closing tag</li>
+                <li>The actual element</li>
+            </ol>
+
+            <h4>Why should you learn HTML?</h4>
+            <ul>
+                <li>To be able to use the fundamental web dev language</li>
+                <li>To hand‑craft beautiful websites</li>
+                <li>To build web applications</li>
+                <li>To impress friends</li>
+                <li>To have fun 👻</li>
+            </ul>
+        </article>
+        <p>Hopefully you learned something new. See you next time!</p>
+        <br>
+    </main>
+
+    <section class="related-posts">
+    
+        <h3>Related Posts </h3>
+        <div class="post-container">
+       
+
+        <img src="image/related-1.jpg" width="80" height="80" alt="related-1, web development" class="bw-image">
+        <a href="https://jonas.io/"><b> How to learn Web Development </b></a>
+        <p>By Jonas Schmedtmann</p>
+
+        <img src="image/related-2.jpg" width="80" height="80" alt="related-2, CSS" class="bw-image">
+        <a href="https://jimdillon.dev/projects/">The Unknown Powers of CSS </a>
+        <p>By Jim Dillon</p>
+
+        <img src="image/related-3.jpg" width="80" height="80" alt="related-3, JavaScript" class="bw-image">
+        <a href="https://www.youtube.com/@freecodecamp">Why JavaScript is Awesome </a>
+        <p>By Matilda</p>
+
+        <article>
+            <!-- article content -->
+            <button class="like-button" onclick="addLike()"> ❤️ Like</button>
+            <p id="like-count">Likes: 0</p>
+        </article>
+        </div>
+
+    </section>
+
+    <footer class="page-footer">
+        <p>Copyright © 2027 by The Code Magazine.</p>
+    </footer>
+
+    <script>
+        let likes = 0;
+
+        function addLike() {
+            likes++;
+            document.getElementById("like-count").textContent = "Likes: " + likes;
+        }
+    </script>
+
+</body>
+
+</html>

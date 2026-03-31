@@ -1,0 +1,123 @@
+/* General Reset and Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto Condensed', sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+    padding: 20px;
+    padding-top:80px ;
+}
+/* Header */
+.main-header {
+    position: fixed;
+    /* Keeps it at the top */
+    top: 0;
+    /* Aligns to the very top */
+    left: 0;
+    width: 100%;
+    /* Full width across the page */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 0 0 8px 8px;
+    /* Rounded bottom corners */
+    z-index: 1000;
+    /* Ensures it stays above other content */
+}
+
+.main-header h1 {
+    font-size: 1.5rem;
+}
+
+.main-header nav {
+    display: flex;
+    gap: 15px;
+}
+
+.main-header a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Main Content */
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+/* Article */
+article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Related Posts Section */
+.related-posts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px 20px;
+    margin-top: 30px;
+    border-top: 5px solid #ddd;
+    border-bottom: 5px solid #ddd;
+}
+
+.related-posts h3 {
+    text-align: center;
+}
+
+
+.post-container{
+    padding: 50px;
+    width: 400px;
+    height: 500px;
+}
+.related-posts img {
+    border-radius: 8px;
+}
+
+.related-posts a {
+    font-weight: bold;
+    color: #0077cc;
+    text-decoration: none;
+}
+
+/* Like Button */
+.like-button {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+#like-count {
+    margin-top: 10px;
+}
+
+/* Footer */
+.page-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}

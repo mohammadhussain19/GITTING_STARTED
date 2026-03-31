@@ -1,0 +1,150 @@
+
+.main-header {
+    background-color: #e7e8e9a8;
+    color: skyblue;
+    padding: 20px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+
+.main-header nav a {
+    color: skyblue;
+    margin-right: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    
+}
+.main-header nav a:hover {
+    background-color: skyblue;
+    color: #fff;
+}
+body {
+    font-family: "Roboto Condensed",sans-serif;
+    font-size: 20px;
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    border-top: skyblue solid 5px;
+}
+article h2 {
+    font-size: 3.2rem;
+    margin-bottom: 10px;
+    color: skyblue;
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+/*
+.corner-label {
+    float: right;
+    font-weight: bold;
+    color: #000;
+}
+        */
+article p {
+    margin-bottom: 20px;
+}
+article h3 {
+    margin-top: 30px;
+    color: skyblue;
+}
+.top-label{
+    display:inline-block;
+    background-color: #f9d71c;
+    color: #000;
+    font-weight: bold;
+    font-size: 0.9rem;
+    padding: 4px 10px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 1px;
+    float:right ;
+}
+h4 {
+    margin-top: 20px;
+    font-size: 20px;
+    color: skyblue;
+}
+
+/* related posts section */
+
+.related-posts {
+    max-width: 450px;  
+    margin-right: auto;
+    padding: 1em;
+    background-color: #f9f9f9;
+    border-radius: 10px 100px;
+    border-top: skyblue solid 2px;
+    border-bottom: skyblue solid 2px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);  
+
+}
+.related-posts h3 {
+    text-align: center;
+    margin: 0 0 20px;
+    color: #444;
+   
+}
+
+/* Post container styles 
+.post-container {
+    display: grid;
+    gap:0;
+
+}
+*/
+
+section.related-posts a {
+    text-decoration: none;
+    color: #008cba;
+    font-weight: bold;
+}
+section.related-posts a:hover {
+    text-decoration: underline;
+}
+.bw-image {
+    filter: grayscale(100%);
+}
+.bw-image:hover {
+    filter: grayscale(0%);
+    border: #000 solid 1px;
+}
+/* Footer styles 
+.post-container img {
+    width: 70px;
+    height: 70px;
+    border-radius: 5px;
+}
+        */
+.page-footer {
+   margin-left: 120px;
+    font-size: 0.85rem;
+    color: #666;
+    margin-top: 3px;
+}
+.like-button {
+    background-color: #d0d2d3;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    float: right;
+}
+.like-button:hover {
+    background-color: #aec2c6;
+    border: #000 solid 1px;
+}
+
+          
